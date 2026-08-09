@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Juventude — Pulso</title>
+<meta name="description" content="As vozes de quem vai herdar as decisões de hoje. Habitação, trabalho e saúde mental na vida de quem está a começar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="category" data-category="juventude">
+
+<div class="grain"></div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="index.html" class="logo">
+      <span class="logo-dot" aria-hidden="true"></span>
+      Pulso
+    </a>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a href="sociedade.html">Sociedade</a>
+      <a href="ambiente.html">Ambiente</a>
+      <a href="saude.html">Saúde</a>
+      <a href="educacao.html">Educação</a>
+      <a href="juventude.html" class="is-active">Juventude</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="category-strip">
+    <div class="category-strip-inner">
+      <a href="sociedade.html" class="chip" style="--c: var(--c-sociedade)"><span class="chip-dot"></span>Sociedade</a>
+      <a href="ambiente.html" class="chip" style="--c: var(--c-ambiente)"><span class="chip-dot"></span>Ambiente</a>
+      <a href="saude.html" class="chip" style="--c: var(--c-saude)"><span class="chip-dot"></span>Saúde</a>
+      <a href="educacao.html" class="chip" style="--c: var(--c-educacao)"><span class="chip-dot"></span>Educação</a>
+      <a href="juventude.html" class="chip is-active" style="--c: var(--c-juventude)"><span class="chip-dot"></span>Juventude</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="category-hero" style="--c: var(--c-juventude)">
+    <div class="wrap">
+      <p class="eyebrow"><span class="pillar-pulse" aria-hidden="true"></span>Categoria</p>
+      <h1 class="category-title">Juventude</h1>
+      <p class="category-desc">As vozes de quem vai herdar as decisões de hoje. Habitação, trabalho e saúde mental na vida de quem está a começar.</p>
+      <p class="category-count" id="categoryCount"></p>
+    </div>
+  </section>
+
+  <section class="articles-list">
+    <div class="wrap">
+      <div class="articles-list-grid" id="categoryArticlesGrid"></div>
+      <p class="archive-note" id="archiveNote"></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="sobre">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <a href="index.html" class="logo">
+        <span class="logo-dot" aria-hidden="true"></span>
+        Pulso
+      </a>
+      <p>Um blogue sobre as questões sociais que a pressa do quotidiano
+        costuma deixar para trás. Escrito com rigor e com espaço para quem
+        normalmente não é ouvido.</p>
+    </div>
+    <div class="footer-links">
+      <h4>Categorias</h4>
+      <a href="sociedade.html">Sociedade</a>
+      <a href="ambiente.html">Ambiente</a>
+      <a href="saude.html">Saúde</a>
+      <a href="educacao.html">Educação</a>
+      <a href="juventude.html">Juventude</a>
+    </div>
+    <div class="footer-links">
+      <h4>Sobre</h4>
+      <a href="#">A nossa missão</a>
+      <a href="#">Como escrevemos</a>
+      <a href="#">Contacto</a>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>© 2026 Pulso. Todos os direitos reservados.</p>
+    <a href="admin.html" class="admin-link">Gerir conteúdo</a>
+  </div>
+</footer>
+
+<script src="data/categories.js"></script>
+<script src="data/articles.js"></script>
+<script src="js/render.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

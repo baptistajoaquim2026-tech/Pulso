@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gerir conteúdo — Pulso</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body data-page="admin">
+
+<div class="grain"></div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="index.html" class="logo">
+      <span class="logo-dot" aria-hidden="true"></span>
+      Pulso
+    </a>
+    <span class="admin-badge">Painel de gestão</span>
+    <a href="index.html" class="btn btn-ghost btn-small">Ver o site</a>
+  </div>
+</header>
+
+<main class="admin-main">
+  <div class="wrap admin-wrap">
+
+    <section class="admin-intro">
+      <p class="eyebrow">Como funciona</p>
+      <h1>Gerir os artigos do Pulso</h1>
+      <p class="admin-intro-text">
+        Este site é estático — não tem servidor nem base de dados — por isso este painel
+        guarda o teu trabalho neste navegador, como rascunho. Quando terminares, descarrega
+        o ficheiro atualizado e substitui-o na pasta do projeto para publicar as alterações.
+      </p>
+      <ol class="admin-steps">
+        <li>Adiciona, edita ou remove artigos abaixo.</li>
+        <li>Clica em <strong>"Descarregar articles.js"</strong>.</li>
+        <li>Substitui o ficheiro <code>data/articles.js</code> na pasta do site pelo que descarregaste.</li>
+        <li>Publica normalmente (ex: envia para o GitHub).</li>
+      </ol>
+      <div class="admin-status" id="draftStatus"></div>
+    </section>
+
+    <section class="admin-panel">
+      <div class="admin-form-card">
+        <h2 id="formTitle">Novo artigo</h2>
+        <form id="articleForm">
+          <label>
+            Título
+            <input type="text" id="fieldTitle" required maxlength="140" placeholder="Ex: A aldeia que ficou sem água pela terceira vez">
+          </label>
+
+          <label>
+            Resumo
+            <textarea id="fieldExcerpt" required maxlength="240" rows="3" placeholder="Uma ou duas frases que resumem o artigo."></textarea>
+          </label>
+
+          <label>
+            Conteúdo completo
+            <textarea id="fieldContent" required rows="10" placeholder="Escreva o artigo completo. Separe parágrafos com uma linha em branco."></textarea>
+          </label>
+
+          <div class="form-row">
+            <label>
+              Categoria
+              <select id="fieldCategory" required></select>
+            </label>
+            <label>
+              Data
+              <input type="date" id="fieldDate" required>
+            </label>
+          </div>
+
+          <div class="form-row">
+            <label>
+              Tempo de leitura
+              <input type="text" id="fieldReadTime" required placeholder="Ex: 8 min">
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" id="fieldFeatured">
+              Destacar na página inicial
+            </label>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary" id="submitBtn">Guardar artigo</button>
+            <button type="button" class="btn btn-ghost" id="cancelEditBtn" hidden>Cancelar edição</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="admin-list-card">
+        <div class="admin-list-head">
+          <h2>Artigos <span id="articleCount" class="count-badge"></span></h2>
+          <select id="filterCategory" aria-label="Filtrar por categoria">
+            <option value="">Todas as categorias</option>
+          </select>
+        </div>
+        <div id="articleList" class="article-list"></div>
+      </div>
+    </section>
+
+    <section class="admin-export">
+      <div class="export-card">
+        <div>
+          <h2>Publicar alterações</h2>
+          <p>Descarrega o ficheiro atualizado e substitui <code>data/articles.js</code> na pasta do site.</p>
+        </div>
+        <div class="export-actions">
+          <button type="button" class="btn btn-primary" id="exportBtn">Descarregar articles.js</button>
+          <label class="btn btn-ghost import-label">
+            Importar ficheiro
+            <input type="file" id="importInput" accept=".js" hidden>
+          </label>
+          <button type="button" class="btn btn-danger-ghost" id="resetBtn">Repor conteúdo original</button>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="data/categories.js"></script>
+<script src="data/articles.js"></script>
+<script src="js/render.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>

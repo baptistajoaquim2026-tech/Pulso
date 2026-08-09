@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pulso — Problemas sociais em profundidade</title>
+<meta name="description" content="Pulso é um espaço para pensar, com profundidade e humanidade, os problemas que moldam a nossa sociedade: ambiente, saúde, educação e juventude.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+
+<div class="grain"></div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#" class="logo">
+      <span class="logo-dot" aria-hidden="true"></span>
+      Pulso
+    </a>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a href="sociedade.html">Sociedade</a>
+      <a href="ambiente.html">Ambiente</a>
+      <a href="saude.html">Saúde</a>
+      <a href="educacao.html">Educação</a>
+      <a href="juventude.html">Juventude</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <p class="eyebrow">Um espaço para parar e olhar</p>
+      <h1 class="hero-title">
+        Há problemas que a pressa do dia a dia <span class="highlight">apaga</span>.<br>
+        Aqui, paramos para os ver.
+      </h1>
+      <p class="hero-sub">
+        O Pulso é um blogue sobre as questões que moldam a nossa sociedade — escrito
+        com rigor, sem sensacionalismo, e com espaço para quem normalmente não é ouvido.
+      </p>
+      <div class="hero-actions">
+        <a href="#artigos" class="btn btn-primary">Ler os últimos artigos</a>
+        <a href="#sobre" class="btn btn-ghost">Sobre o Pulso</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORIAS -->
+  <section class="pillars" aria-label="Categorias">
+    <div class="wrap">
+      <div class="pillars-grid">
+
+        <a href="sociedade.html" class="pillar" style="--c: var(--c-sociedade)">
+          <span class="pillar-pulse" aria-hidden="true"></span>
+          <span class="pillar-label">Sociedade</span>
+          <p class="pillar-desc">Desigualdade, comunidade e o tecido que nos une.</p>
+        </a>
+
+        <a href="ambiente.html" class="pillar" style="--c: var(--c-ambiente)">
+          <span class="pillar-pulse" aria-hidden="true"></span>
+          <span class="pillar-label">Ambiente</span>
+          <p class="pillar-desc">O planeta que herdámos e o que escolhemos deixar.</p>
+        </a>
+
+        <a href="saude.html" class="pillar" style="--c: var(--c-saude)">
+          <span class="pillar-pulse" aria-hidden="true"></span>
+          <span class="pillar-label">Saúde</span>
+          <p class="pillar-desc">Corpo, mente e o acesso que ainda falta a muitos.</p>
+        </a>
+
+        <a href="educacao.html" class="pillar" style="--c: var(--c-educacao)">
+          <span class="pillar-pulse" aria-hidden="true"></span>
+          <span class="pillar-label">Educação</span>
+          <p class="pillar-desc">Aprender, ensinar e as portas que continuam fechadas.</p>
+        </a>
+
+        <a href="juventude.html" class="pillar" style="--c: var(--c-juventude)">
+          <span class="pillar-pulse" aria-hidden="true"></span>
+          <span class="pillar-label">Juventude</span>
+          <p class="pillar-desc">As vozes de quem vai herdar as decisões de hoje.</p>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ARTIGOS -->
+  <section class="articles" id="artigos">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Últimos artigos</p>
+        <h2>O que estamos a acompanhar</h2>
+      </div>
+
+      <div class="articles-grid" id="articlesGrid"></div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter">
+    <div class="wrap newsletter-inner">
+      <div>
+        <h2>Junte-se à conversa</h2>
+        <p>Um resumo quinzenal com os artigos mais importantes. Sem ruído, sem spam.</p>
+      </div>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="o.seu@email.com" required aria-label="O seu email">
+        <button type="submit" class="btn btn-primary">Subscrever</button>
+      </form>
+      <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="sobre">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <a href="#" class="logo">
+        <span class="logo-dot" aria-hidden="true"></span>
+        Pulso
+      </a>
+      <p>Um blogue sobre as questões sociais que a pressa do quotidiano
+        costuma deixar para trás. Escrito com rigor e com espaço para quem
+        normalmente não é ouvido.</p>
+    </div>
+    <div class="footer-links">
+      <h4>Categorias</h4>
+      <a href="sociedade.html">Sociedade</a>
+      <a href="ambiente.html">Ambiente</a>
+      <a href="saude.html">Saúde</a>
+      <a href="educacao.html">Educação</a>
+      <a href="juventude.html">Juventude</a>
+    </div>
+    <div class="footer-links">
+      <h4>Sobre</h4>
+      <a href="#">A nossa missão</a>
+      <a href="#">Como escrevemos</a>
+      <a href="#">Contacto</a>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>© 2026 Pulso. Todos os direitos reservados.</p>
+    <a href="admin.html" class="admin-link">Gerir conteúdo</a>
+  </div>
+</footer>
+
+<script src="data/categories.js"></script>
+<script src="data/articles.js"></script>
+<script src="js/render.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
